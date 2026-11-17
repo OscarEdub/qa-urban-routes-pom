@@ -35,8 +35,9 @@ class TestUrbanRoutes:
         pass
 
     def test_order_2_ice_creams(self):
-        #Agregar en S9
-        pass
+        for i in range(2):
+            #Agregar en S9
+            pass
 
     def test_car_search_model_appears(self):
         #Agregar en S9
