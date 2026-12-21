@@ -1,5 +1,5 @@
 # File with constants
-URBAN_ROUTES_URL = '' #For the server link
+URBAN_ROUTES_URL = 'https://cnt-b55983da-1d76-49e5-9704-dd59fd2c71e4.containerhub.tripleten-services.com?lng=es' #For the server link
 
 ADDRESS_FROM = 'East 2nd Street, 601'
 ADDRESS_TO= '1300 1st St'
